@@ -11,6 +11,10 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="ED Roster">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script id="edrDiag">(function(){function show(t){try{var d=document.getElementById('edrDiagBox');if(!d){d=document.createElement('div');d.id='edrDiagBox';d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#C81E1E;color:#fff;font:13px/1.4 monospace;padding:10px 14px;white-space:pre-wrap;max-height:45vh;overflow:auto';(document.body||document.documentElement).appendChild(d);}d.textContent+=t+'\n';}catch(e){}}
+window.addEventListener('error',function(e){show('Page error: '+(e.message||e)+' @ line '+e.lineno+':'+e.colno+(e.error&&e.error.stack?'\n'+String(e.error.stack).split('\n').slice(0,4).join('\n'):''));});
+window.addEventListener('unhandledrejection',function(e){var r=e.reason;show('Promise error: '+(r&&r.message||r)+(r&&r.stack?'\n'+String(r.stack).split('\n').slice(0,4).join('\n'):''));});
+window.addEventListener('load',function(){setTimeout(function(){try{var s=document.getElementById('strip');if(s&&!s.children.length)show('Diagnostic: day strip is empty · '+navigator.userAgent+' · tier='+(window.__EDR&&window.__EDR.tier)+' · keys='+Object.keys(localStorage).join(','));}catch(e){}},3000);});})();</script>
 <title>Khoula ED Roster Block 4</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
