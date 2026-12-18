@@ -7,6 +7,7 @@ self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(keys => 
 self.addEventListener('fetch', e => {
   const req = e.request; if (req.method !== 'GET') return;
   const url = new URL(req.url); if (url.origin !== location.origin) return;
+  if (url.pathname.includes('/media/') || req.headers.has('range')) return;   // videos (media/): left to the browser, so range requests and seeking work and nothing large is cached (18 Dec 2026)
   if (req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('index.html')) {
     // cache: 'no-cache' revalidates with GitHub Pages every time (a 304 when nothing changed), so a refreshed roster is
     // never hidden behind the browser's 10-minute HTTP cache; offline, the last good copy is served.
