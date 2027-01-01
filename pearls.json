@@ -1,0 +1,22 @@
+{
+ "about": "Khoula Hospital Emergency Department - the approved store of daily emergency-medicine pearls for the staff website (Daily pearl tab and the Day view card, every login, never the open page). Drafted in chat in weekly batches from EM:RAP and CorePendium (read in Dr Isra's built-in browser while she is signed in; 'pearls' in chat), in our own words with the segment named, each with a primary reference checked on PubMed, and every batch approved by Dr Isra before it is stored here. Released day by day: pearls_release.py writes pearls.json next to the website with the pearls dated up to today (Asia/Muscat) at each mirror run (05:00 and 13:00 Muscat); a pearl dated after today never reaches the website. Fields: date, topic, title, bottomLine, why (2-3 sentences), source (the EM:RAP show, date and segment), reference {citation, pmid, doi, url}, by (batch). Educational reminders only; they do not replace clinical judgement or the department's protocols.",
+ "updated": "2027-01-01T05:30:00Z",
+ "released": "2027-01-01",
+ "pearls": [
+  {
+   "date": "2027-01-01",
+   "topic": "Resuscitation",
+   "title": "In cardiac arrest, keep the adult bag and put the fluids away",
+   "bottomLine": "Ventilate with a standard adult bag, squeezed slowly with one hand to about 500 mL; do not hang routine IV fluids during CPR unless the patient is bleeding or clearly volume-depleted.",
+   "why": "The 2026 ILCOR consensus found that a smaller adult bag did not stop over-ventilation and, in one large EMS system, went with fewer patients regaining a pulse: technique matters, not bag size. Routine IV fluid during CPR improved neither ROSC nor survival across 58 studies and brought more pulmonary oedema and kidney injury; blood is the fluid when haemorrhage is the cause.",
+   "source": "EM:RAP, 14 Dec 2026, episode “Dark Resusces”, segment “The Man From ILCOR 2026” (Stuart Swadron and Jestin Carlson)",
+   "reference": {
+    "citation": "Bray JE, Djarv T, Drennan IR, et al. 2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary. Circulation. 2026;154(23):e801-e883.",
+    "pmid": "43147917",
+    "doi": "10.1161/CIR.0000000000001473",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147917/"
+   },
+   "by": "emrap-batch-1"
+  }
+ ]
+}
