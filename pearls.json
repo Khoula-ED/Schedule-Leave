@@ -1,7 +1,7 @@
 {
  "about": "Khoula Hospital Emergency Department - daily clinical reminders for the staff website, each with its reference. They do not replace clinical judgement or ED protocols.",
  "updated": "2027-01-01T05:30:00Z",
- "released": "2027-01-01",
+ "released": "2027-01-02",
  "pearls": [
   {
    "date": "2027-01-01",
@@ -14,6 +14,19 @@
     "pmid": "43147917",
     "doi": "10.1161/CIR.0000000000001473",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43147917/"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "Trauma",
+   "title": "Traumatic arrest is a different arrest",
+   "bottomLine": "Compress only as a bridge to the fix, hold the adrenaline and the crystalloid, give blood, and decide on thoracotomy by mechanism and signs of life: a penetrating chest injury with tamponade and recent signs of life is the patient who survives it.",
+   "why": "In traumatic arrest the problem is the tank, the tamponade or the tension, so adrenaline and crystalloid do little. The 2024 Western Trauma Association algorithm puts the effort into reversing the cause and reserves thoracotomy for penetrating trauma with signs of life on arrival or lost minutes before; blunt arrest out of hospital survives in low single figures.",
+   "reference": {
+    "citation": "Tesoriero R, Coimbra R, Biffl WL, et al. Adult emergency resuscitative thoracotomy: A Western Trauma Association clinical decisions algorithm. J Trauma Acute Care Surg. 2024;97(6):961-968.",
+    "pmid": "39451159",
+    "doi": "10.1097/TA.0000000000004462",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39451159/"
    }
   }
  ]
